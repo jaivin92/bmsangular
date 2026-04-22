@@ -1,0 +1,7 @@
+.panel { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 1rem; padding: 1rem; overflow: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: .55rem; border-bottom: 1px solid var(--border-color); }
+.pill { text-transform: capitalize; padding: .2rem .6rem; border-radius: 999px; font-size: .75rem; }
+.healthy { background: color-mix(in srgb, var(--success), transparent 82%); color: var(--success); }
+.warning { background: color-mix(in srgb, #ffb020, transparent 82%); color: #ffb020; }
+.error { background: color-mix(in srgb, var(--danger), transparent 82%); color: var(--danger); }

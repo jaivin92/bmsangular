@@ -1,0 +1,5 @@
+<article class="card">
+  <p class="label">{{ kpi.label }}</p>
+  <h3>{{ kpi.value }}</h3>
+  <p class="delta" [class.up]="kpi.trend === 'up'" [class.down]="kpi.trend === 'down'">{{ kpi.delta }}</p>
+</article>

@@ -1,0 +1,20 @@
+<div class="shell" *ngIf="snapshot$ | async as snapshot">
+  <header class="hero">
+    <div>
+      <h1>Building Management System</h1>
+      <p>Dynamic Angular dashboard connected to bmsnodeapi routes.</p>
+    </div>
+    <app-theme-toggle />
+  </header>
+
+  <section class="kpi-grid">
+    <app-kpi-card *ngFor="let kpi of snapshot.kpis" [kpi]="kpi" />
+  </section>
+
+  <section class="content-grid">
+    <app-module-grid [modules]="snapshot.modules" />
+    <app-activity-feed [activity]="snapshot.activity" />
+  </section>
+
+  <app-quick-actions />
+</div>
