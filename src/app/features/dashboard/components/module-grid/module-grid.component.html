@@ -1,0 +1,16 @@
+<section class="panel">
+  <h2>API Modules</h2>
+  <table>
+    <thead>
+      <tr><th>Module</th><th>Endpoint</th><th>Records</th><th>Status</th></tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let module of modules">
+        <td>{{ module.module }}</td>
+        <td><code>{{ module.endpoint }}</code></td>
+        <td>{{ module.count }}</td>
+        <td><span class="pill" [ngClass]="module.status">{{ module.status }}</span></td>
+      </tr>
+    </tbody>
+  </table>
+</section>

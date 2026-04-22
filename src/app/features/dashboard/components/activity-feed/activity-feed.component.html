@@ -1,0 +1,7 @@
+<aside class="panel">
+  <h2>Activity Feed</h2>
+  <article *ngFor="let item of activity" class="item" [ngClass]="item.severity">
+    <strong>{{ item.title }}</strong>
+    <p>{{ item.description }}</p>
+  </article>
+</aside>

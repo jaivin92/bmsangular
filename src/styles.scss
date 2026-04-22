@@ -1,0 +1,23 @@
+:root {
+  --bg: #f4f7fb;
+  --card-bg: #ffffff;
+  --text-primary: #111827;
+  --border-color: #dde4ef;
+  --brand-soft: #76a8ff66;
+  --success: #16a34a;
+  --danger: #dc2626;
+}
+
+:root[data-theme='dark'] {
+  --bg: #090d16;
+  --card-bg: #131a2a;
+  --text-primary: #f6f8fc;
+  --border-color: #27314d;
+  --brand-soft: #5f7dff4d;
+  --success: #4ade80;
+  --danger: #f87171;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text-primary); font-family: Inter, Arial, sans-serif; }
+code { font-size: .85rem; }
